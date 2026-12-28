@@ -1,0 +1,82 @@
+﻿TERMS OF USE FOR TRELVA (TEST VERSION)
+Deutsche Fassung weiter unten.
+
+These terms apply to the Trelva test versions, which DeepBlueMind offers at https://deepbluemind74.github.io/Trelva/.
+By installing or using Trelva, you agree to them.
+
+1. FREE TO USE
+You may use Trelva free of charge, on as many of your own computers as you like. You may keep using a test version that you
+have received under these terms free of charge, even if a later version costs money.
+
+2. YOUR MUSIC BELONGS TO YOU
+You may use everything you make with Trelva for any purpose, including commercial releases, concerts, films and games. You
+owe no payment and do not have to name Trelva.
+
+3. PLEASE SHARE THE LINK, NOT THE FILES
+Please send others to the website above. You may not pass on, upload, sell or rent out the Trelva files. Copies for your own
+backup are fine.
+
+4. WHAT IS NOT ALLOWED
+You may not change Trelva, offer it as your own work, or take it apart to obtain its source code, except where the law
+allows this regardless of these terms.
+
+5. THIS IS A TEST VERSION
+Trelva may contain errors, stop working or behave unexpectedly. Please save your projects and keep backups. There is no
+promise of support, updates or a finished version.
+
+6. LIABILITY
+Trelva is provided free of charge and as it is. DeepBlueMind is liable without limit for intent and gross negligence, for
+injury to life, body or health, and wherever the law does not allow liability to be limited. Beyond that, DeepBlueMind is
+not liable. Your legal rights as a consumer remain unaffected.
+
+7. SOFTWARE BY OTHERS
+Trelva contains software by other authors. Their licences are in THIRD-PARTY-NOTICES.txt and apply to those parts. Nothing
+in these terms limits the rights they give you.
+
+8. CHANGES
+New versions may come with new terms. The terms that came with your version continue to apply to it.
+
+Questions: https://github.com/deepbluemind74/Trelva/issues (public)
+
+
+====================================================================================================
+
+
+NUTZUNGSBEDINGUNGEN FÜR TRELVA (TESTVERSION)
+
+Diese Bedingungen gelten für die Testversionen von Trelva, die DeepBlueMind unter https://deepbluemind74.github.io/Trelva/
+anbietet. Mit der Installation oder Nutzung von Trelva stimmst du ihnen zu.
+
+1. KOSTENLOSE NUTZUNG
+Du darfst Trelva kostenlos nutzen, auf beliebig vielen eigenen Computern. Eine Testversion, die du unter diesen Bedingungen
+erhalten hast, darfst du kostenlos weiter nutzen, auch wenn eine spätere Version Geld kostet.
+
+2. DEINE MUSIK GEHÖRT DIR
+Alles, was du mit Trelva machst, darfst du für jeden Zweck verwenden, auch für kommerzielle Veröffentlichungen, Konzerte,
+Filme und Spiele. Du musst dafür nichts bezahlen und Trelva nicht nennen.
+
+3. BITTE DEN LINK TEILEN, NICHT DIE DATEIEN
+Bitte verweise andere auf die Website oben. Du darfst die Dateien von Trelva nicht weitergeben, hochladen, verkaufen oder
+vermieten. Kopien für deine eigene Datensicherung sind erlaubt.
+
+4. WAS NICHT ERLAUBT IST
+Du darfst Trelva nicht verändern, nicht als dein eigenes Werk anbieten und nicht zerlegen, um an den Quellcode zu kommen,
+außer soweit das Gesetz dies unabhängig von diesen Bedingungen erlaubt.
+
+5. DIES IST EINE TESTVERSION
+Trelva kann Fehler enthalten, ausfallen oder sich unerwartet verhalten. Bitte speichere deine Projekte und lege
+Sicherungskopien an. Hilfe, Aktualisierungen oder eine fertige Version werden nicht zugesagt.
+
+6. HAFTUNG
+Trelva wird kostenlos und so bereitgestellt, wie es ist. DeepBlueMind haftet unbeschränkt bei Vorsatz und grober
+Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit und überall dort, wo das Gesetz keine Beschränkung der
+Haftung zulässt. Darüber hinaus haftet DeepBlueMind nicht. Deine gesetzlichen Rechte als Verbraucher bleiben unberührt.
+
+7. SOFTWARE ANDERER
+Trelva enthält Software anderer Autoren. Deren Lizenzen stehen in THIRD-PARTY-NOTICES.txt und gelten für diese Teile. Die
+Rechte, die sie dir geben, werden durch diese Bedingungen nicht eingeschränkt.
+
+8. ÄNDERUNGEN
+Neue Versionen können neue Bedingungen haben. Für deine Version gelten weiter die Bedingungen, mit denen du sie bekommen hast.
+
+Fragen: https://github.com/deepbluemind74/Trelva/issues (öffentlich)

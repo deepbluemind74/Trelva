@@ -41,6 +41,10 @@ Logic and GarageBand cannot load VST3 plugins.
 
 Then let your DAW look for new plugins.
 
+## Terms of use
+
+Trelva is free to use, also for commercial music. Please share the link to the website instead of the files. By installing it, you agree to the [terms of use](terms.txt) (English and German).
+
 ## Manuals
 
 Every ZIP contains all six manuals. You can also read them here:
