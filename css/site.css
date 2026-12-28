@@ -69,7 +69,7 @@ nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 4px 26px;
+  gap: 4px clamp(36px, 5vw, 64px);
 }
 .links a {
   font-size: 0.8rem;
